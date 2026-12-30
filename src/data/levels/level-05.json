@@ -1,0 +1,97 @@
+{
+  "id": "level-05",
+  "name": "Ải 5: Pháo Đài Thượng Nguồn",
+  "biome": "citadel",
+  "description": "Trận quyết chiến 6 đợt trên hai nhánh sông hội tụ trước Thành B — đối đầu Boss Siêu Hạm Pháo Đài!",
+  "startingGold": 850,
+  "passiveGoldPerSec": 28,
+  "castleA": { "maxHp": 18000, "position": [-22, 0, -12] },
+  "castleB": { "maxHp": 12000, "position": [22, 0, 12] },
+  "riverPaths": [
+    [
+      [-20, 0, -11],
+      [-10, 0, -14],
+      [2, 0, -10],
+      [10, 0, -2],
+      [13, 0, 5],
+      [20, 0, 11]
+    ],
+    [
+      [-20, 0, -11],
+      [-15, 0, -1],
+      [-6, 0, 9],
+      [4, 0, 10],
+      [13, 0, 5],
+      [20, 0, 11]
+    ]
+  ],
+  "buildSlots": [
+    { "id": "slot-1", "type": "land", "position": [-7, 1, -6] },
+    { "id": "slot-2", "type": "land", "position": [1, 1, -2] },
+    { "id": "slot-3", "type": "land", "position": [6, 1, -14] },
+    { "id": "slot-4", "type": "land", "position": [15, 1, -4] },
+    { "id": "slot-5", "type": "land", "position": [-13, 1, 11] },
+    { "id": "slot-6", "type": "land", "position": [7, 1, 4] },
+    { "id": "slot-7", "type": "land", "position": [10, 1, 13] },
+    { "id": "slot-8", "type": "land", "position": [-1, 1, 4] },
+    { "id": "slot-9", "type": "water", "position": [2, 0, -10] },
+    { "id": "slot-10", "type": "water", "position": [-6, 0, 9] },
+    { "id": "slot-11", "type": "water", "position": [13, 0, 5] },
+    { "id": "slot-12", "type": "water", "position": [17, 0, 8] }
+  ],
+  "waves": [
+    {
+      "waveNumber": 1,
+      "delayBeforeStart": 3,
+      "spawns": [
+        { "shipType": "scout_skiff", "count": 6, "interval": 1.2, "pathIndex": 0 },
+        { "shipType": "armored_boat", "count": 4, "interval": 1.8, "pathIndex": 1 }
+      ]
+    },
+    {
+      "waveNumber": 2,
+      "delayBeforeStart": 9,
+      "spawns": [
+        { "shipType": "armored_boat", "count": 4, "interval": 1.7, "pathIndex": 0 },
+        { "shipType": "steam_gunboat", "count": 2, "interval": 2.6, "pathIndex": 0 },
+        { "shipType": "steam_gunboat", "count": 3, "interval": 2.5, "pathIndex": 1 }
+      ]
+    },
+    {
+      "waveNumber": 3,
+      "delayBeforeStart": 10,
+      "spawns": [
+        { "shipType": "steam_gunboat", "count": 4, "interval": 2.2, "pathIndex": 0 },
+        { "shipType": "heavy_ironclad", "count": 2, "interval": 3.8, "pathIndex": 1 }
+      ]
+    },
+    {
+      "waveNumber": 4,
+      "delayBeforeStart": 11,
+      "spawns": [
+        { "shipType": "heavy_ironclad", "count": 2, "interval": 3.5, "pathIndex": 0 },
+        { "shipType": "steam_gunboat", "count": 3, "interval": 2.2, "pathIndex": 0 },
+        { "shipType": "heavy_ironclad", "count": 2, "interval": 3.5, "pathIndex": 1 }
+      ]
+    },
+    {
+      "waveNumber": 5,
+      "delayBeforeStart": 12,
+      "spawns": [
+        { "shipType": "steam_gunboat", "count": 5, "interval": 1.8, "pathIndex": 0 },
+        { "shipType": "heavy_ironclad", "count": 2, "interval": 3.0, "pathIndex": 0 },
+        { "shipType": "heavy_ironclad", "count": 3, "interval": 3.2, "pathIndex": 1 }
+      ]
+    },
+    {
+      "waveNumber": 6,
+      "delayBeforeStart": 13,
+      "spawns": [
+        { "shipType": "super_dreadnought", "count": 1, "interval": 5.0, "pathIndex": 0 },
+        { "shipType": "heavy_ironclad", "count": 2, "interval": 3.5, "pathIndex": 0 },
+        { "shipType": "steam_gunboat", "count": 4, "interval": 2.0, "pathIndex": 1 },
+        { "shipType": "heavy_ironclad", "count": 2, "interval": 3.5, "pathIndex": 1 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "level-02",
+  "name": "Ải 2: Khúc Cua Chữ S",
+  "biome": "canyon",
+  "description": "Dòng sông uốn lượn gắt tạo điểm nghẽn lý tưởng để bố trí thủy lôi, xích chắn và cọc ngầm.",
+  "startingGold": 520,
+  "passiveGoldPerSec": 20,
+  "castleA": { "maxHp": 7500, "position": [-22, 0, -13] },
+  "castleB": { "maxHp": 10000, "position": [22, 0, 12] },
+  "riverPaths": [
+    [
+      [-20, 0, -11],
+      [-5, 0, -13],
+      [9, 0, -8],
+      [-8, 0, 2],
+      [6, 0, 12],
+      [20, 0, 11]
+    ]
+  ],
+  "buildSlots": [
+    { "id": "slot-1", "type": "land", "position": [-12, 1, -7] },
+    { "id": "slot-2", "type": "land", "position": [2, 1, -4] },
+    { "id": "slot-3", "type": "land", "position": [14, 1, -3] },
+    { "id": "slot-4", "type": "land", "position": [-1, 1, 6] },
+    { "id": "slot-5", "type": "land", "position": [-15, 1, 6] },
+    { "id": "slot-6", "type": "land", "position": [13, 1, 6] },
+    { "id": "slot-7", "type": "water", "position": [6, 0, -9] },
+    { "id": "slot-8", "type": "water", "position": [-6, 0, 0] },
+    { "id": "slot-9", "type": "water", "position": [0, 0, 8] },
+    { "id": "slot-10", "type": "water", "position": [14, 0, 11] }
+  ],
+  "waves": [
+    {
+      "waveNumber": 1,
+      "delayBeforeStart": 3,
+      "spawns": [
+        { "shipType": "scout_skiff", "count": 6, "interval": 1.4, "pathIndex": 0 },
+        { "shipType": "armored_boat", "count": 2, "interval": 2.4, "pathIndex": 0 }
+      ]
+    },
+    {
+      "waveNumber": 2,
+      "delayBeforeStart": 9,
+      "spawns": [
+        { "shipType": "armored_boat", "count": 4, "interval": 2.0, "pathIndex": 0 },
+        { "shipType": "steam_gunboat", "count": 2, "interval": 3.2, "pathIndex": 0 }
+      ]
+    },
+    {
+      "waveNumber": 3,
+      "delayBeforeStart": 10,
+      "spawns": [
+        { "shipType": "scout_skiff", "count": 8, "interval": 0.9, "pathIndex": 0 },
+        { "shipType": "steam_gunboat", "count": 3, "interval": 2.8, "pathIndex": 0 }
+      ]
+    },
+    {
+      "waveNumber": 4,
+      "delayBeforeStart": 11,
+      "spawns": [
+        { "shipType": "steam_gunboat", "count": 3, "interval": 2.5, "pathIndex": 0 },
+        { "shipType": "heavy_ironclad", "count": 2, "interval": 4.2, "pathIndex": 0 }
+      ]
+    }
+  ]
+}

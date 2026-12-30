@@ -1,0 +1,123 @@
+{
+  "basic_cannon": {
+    "id": "basic_cannon",
+    "name": "Ụ Pháo Cơ Bản",
+    "placement": "land",
+    "cost": 150,
+    "damage": 45,
+    "range": 10,
+    "fireRate": 1.2,
+    "projectileSpeed": 22,
+    "aoeRadius": 0,
+    "slowFactor": 0,
+    "color": "#64748b"
+  },
+  "rocket_turret": {
+    "id": "rocket_turret",
+    "name": "Ụ Tên Lửa",
+    "placement": "land",
+    "cost": 250,
+    "damage": 75,
+    "range": 12,
+    "fireRate": 0.7,
+    "projectileSpeed": 18,
+    "aoeRadius": 3.0,
+    "slowFactor": 0,
+    "color": "#dc2626"
+  },
+  "mortar": {
+    "id": "mortar",
+    "name": "Pháo Cối",
+    "placement": "land",
+    "cost": 380,
+    "damage": 160,
+    "range": 16,
+    "fireRate": 0.4,
+    "projectileSpeed": 14,
+    "aoeRadius": 4.2,
+    "slowFactor": 0,
+    "color": "#78350f"
+  },
+  "tesla_tower": {
+    "id": "tesla_tower",
+    "name": "Ụ Lôi Điện",
+    "placement": "land",
+    "cost": 450,
+    "damage": 65,
+    "range": 9.5,
+    "fireRate": 1.5,
+    "projectileSpeed": 40,
+    "aoeRadius": 0,
+    "slowFactor": 0.4,
+    "color": "#0284c7"
+  },
+  "railgun": {
+    "id": "railgun",
+    "name": "Đại Pháo Tối Tân",
+    "placement": "land",
+    "cost": 650,
+    "damage": 350,
+    "range": 18,
+    "fireRate": 0.5,
+    "projectileSpeed": 50,
+    "aoeRadius": 0,
+    "armorPierce": true,
+    "slowFactor": 0,
+    "color": "#eab308"
+  },
+  "naval_mine": {
+    "id": "naval_mine",
+    "name": "Mìn Nổi Thủy Lôi",
+    "placement": "water",
+    "cost": 80,
+    "damage": 350,
+    "range": 2.2,
+    "aoeRadius": 3.5,
+    "consumable": true,
+    "color": "#1f2937"
+  },
+  "chain_barrier": {
+    "id": "chain_barrier",
+    "name": "Xích Sắt Chắn Sông",
+    "placement": "water",
+    "cost": 160,
+    "damage": 20,
+    "range": 2.5,
+    "slowFactor": 0.65,
+    "consumable": false,
+    "color": "#475569"
+  },
+  "submerged_spikes": {
+    "id": "submerged_spikes",
+    "name": "Bẫy Cọc Ngầm",
+    "placement": "water",
+    "cost": 120,
+    "damage": 60,
+    "range": 2.5,
+    "slowFactor": 0.25,
+    "consumable": false,
+    "color": "#854d0e"
+  },
+  "harpoon_station": {
+    "id": "harpoon_station",
+    "name": "Trạm Phóng Harpoon",
+    "placement": "water",
+    "cost": 200,
+    "damage": 110,
+    "range": 4.2,
+    "slowFactor": 0.45,
+    "consumable": false,
+    "color": "#b45309"
+  },
+  "torpedo_launcher": {
+    "id": "torpedo_launcher",
+    "name": "Trạm Phóng Ngư Lôi",
+    "placement": "water",
+    "cost": 260,
+    "damage": 180,
+    "range": 4.8,
+    "aoeRadius": 2.8,
+    "consumable": false,
+    "color": "#0f766e"
+  }
+}

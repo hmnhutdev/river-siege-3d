@@ -1,0 +1,84 @@
+{
+  "id": "level-03",
+  "name": "Ải 3: Cù Lao Đá Ngầm",
+  "biome": "island",
+  "description": "Hai nhánh sông tách đôi ôm lấy cù lao trung tâm — chiếm giữ 2 ụ đất trên cù lao để khống chế cả hai ngả.",
+  "startingGold": 600,
+  "passiveGoldPerSec": 22,
+  "castleA": { "maxHp": 10000, "position": [-22, 0, -12] },
+  "castleB": { "maxHp": 10000, "position": [22, 0, 12] },
+  "riverPaths": [
+    [
+      [-20, 0, -10],
+      [-11, 0, -7],
+      [-1, 0, -12],
+      [9, 0, -7],
+      [14, 0, 3],
+      [20, 0, 10]
+    ],
+    [
+      [-20, 0, -10],
+      [-13, 0, -1],
+      [-6, 0, 9],
+      [5, 0, 11],
+      [14, 0, 7],
+      [20, 0, 10]
+    ]
+  ],
+  "buildSlots": [
+    { "id": "slot-island-1", "type": "land", "position": [-3, 1, -2] },
+    { "id": "slot-island-2", "type": "land", "position": [4, 1, 2] },
+    { "id": "slot-3", "type": "land", "position": [-12, 1, -13] },
+    { "id": "slot-4", "type": "land", "position": [9, 1, -13] },
+    { "id": "slot-5", "type": "land", "position": [-12, 1, 11] },
+    { "id": "slot-6", "type": "land", "position": [17, 1, -2] },
+    { "id": "slot-7", "type": "water", "position": [-1, 0, -12] },
+    { "id": "slot-8", "type": "water", "position": [-5, 0, 9] },
+    { "id": "slot-9", "type": "water", "position": [13, 0, 5] }
+  ],
+  "waves": [
+    {
+      "waveNumber": 1,
+      "delayBeforeStart": 3,
+      "spawns": [
+        { "shipType": "scout_skiff", "count": 5, "interval": 1.6, "pathIndex": 0 },
+        { "shipType": "scout_skiff", "count": 4, "interval": 1.8, "pathIndex": 1 }
+      ]
+    },
+    {
+      "waveNumber": 2,
+      "delayBeforeStart": 9,
+      "spawns": [
+        { "shipType": "armored_boat", "count": 3, "interval": 2.3, "pathIndex": 0 },
+        { "shipType": "armored_boat", "count": 3, "interval": 2.3, "pathIndex": 1 }
+      ]
+    },
+    {
+      "waveNumber": 3,
+      "delayBeforeStart": 10,
+      "spawns": [
+        { "shipType": "steam_gunboat", "count": 3, "interval": 3.0, "pathIndex": 0 },
+        { "shipType": "scout_skiff", "count": 6, "interval": 1.0, "pathIndex": 1 },
+        { "shipType": "armored_boat", "count": 2, "interval": 2.4, "pathIndex": 1 }
+      ]
+    },
+    {
+      "waveNumber": 4,
+      "delayBeforeStart": 11,
+      "spawns": [
+        { "shipType": "heavy_ironclad", "count": 1, "interval": 4.0, "pathIndex": 0 },
+        { "shipType": "steam_gunboat", "count": 2, "interval": 2.8, "pathIndex": 0 },
+        { "shipType": "steam_gunboat", "count": 3, "interval": 2.8, "pathIndex": 1 }
+      ]
+    },
+    {
+      "waveNumber": 5,
+      "delayBeforeStart": 12,
+      "spawns": [
+        { "shipType": "heavy_ironclad", "count": 2, "interval": 4.2, "pathIndex": 0 },
+        { "shipType": "heavy_ironclad", "count": 1, "interval": 4.5, "pathIndex": 1 },
+        { "shipType": "steam_gunboat", "count": 2, "interval": 2.5, "pathIndex": 1 }
+      ]
+    }
+  ]
+}

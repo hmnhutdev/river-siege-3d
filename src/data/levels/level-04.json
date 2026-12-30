@@ -1,0 +1,85 @@
+{
+  "id": "level-04",
+  "name": "Ải 4: Hẻm Núi Công Nghiệp",
+  "biome": "industrial",
+  "description": "Hai luồng hẹp xuyên hẻm đá với mật độ dày đặc Tàu Hơi Nước và Thiết Giáp Hạm bọc giáp nặng.",
+  "startingGold": 700,
+  "passiveGoldPerSec": 25,
+  "castleA": { "maxHp": 13000, "position": [-22, 0, -12] },
+  "castleB": { "maxHp": 11000, "position": [22, 0, 12] },
+  "riverPaths": [
+    [
+      [-20, 0, -11],
+      [-11, 0, -13],
+      [-1, 0, -6],
+      [9, 0, -9],
+      [15, 0, 1],
+      [20, 0, 10]
+    ],
+    [
+      [-20, 0, -11],
+      [-14, 0, -2],
+      [-5, 0, 6],
+      [5, 0, 5],
+      [12, 0, 11],
+      [20, 0, 10]
+    ]
+  ],
+  "buildSlots": [
+    { "id": "slot-1", "type": "land", "position": [-9, 1, -6] },
+    { "id": "slot-2", "type": "land", "position": [1, 1, -12] },
+    { "id": "slot-3", "type": "land", "position": [1, 1, 0] },
+    { "id": "slot-4", "type": "land", "position": [10, 1, -2] },
+    { "id": "slot-5", "type": "land", "position": [-10, 1, 11] },
+    { "id": "slot-6", "type": "land", "position": [5, 1, 12] },
+    { "id": "slot-7", "type": "land", "position": [17, 1, -5] },
+    { "id": "slot-8", "type": "water", "position": [-1, 0, -6] },
+    { "id": "slot-9", "type": "water", "position": [-5, 0, 6] },
+    { "id": "slot-10", "type": "water", "position": [13, 0, 6] }
+  ],
+  "waves": [
+    {
+      "waveNumber": 1,
+      "delayBeforeStart": 3,
+      "spawns": [
+        { "shipType": "armored_boat", "count": 4, "interval": 1.8, "pathIndex": 0 },
+        { "shipType": "armored_boat", "count": 4, "interval": 1.8, "pathIndex": 1 }
+      ]
+    },
+    {
+      "waveNumber": 2,
+      "delayBeforeStart": 9,
+      "spawns": [
+        { "shipType": "steam_gunboat", "count": 4, "interval": 2.4, "pathIndex": 0 },
+        { "shipType": "armored_boat", "count": 4, "interval": 1.6, "pathIndex": 1 }
+      ]
+    },
+    {
+      "waveNumber": 3,
+      "delayBeforeStart": 10,
+      "spawns": [
+        { "shipType": "steam_gunboat", "count": 3, "interval": 2.2, "pathIndex": 0 },
+        { "shipType": "heavy_ironclad", "count": 1, "interval": 3.5, "pathIndex": 0 },
+        { "shipType": "steam_gunboat", "count": 4, "interval": 2.3, "pathIndex": 1 }
+      ]
+    },
+    {
+      "waveNumber": 4,
+      "delayBeforeStart": 11,
+      "spawns": [
+        { "shipType": "heavy_ironclad", "count": 2, "interval": 3.5, "pathIndex": 0 },
+        { "shipType": "heavy_ironclad", "count": 2, "interval": 3.5, "pathIndex": 1 }
+      ]
+    },
+    {
+      "waveNumber": 5,
+      "delayBeforeStart": 12,
+      "spawns": [
+        { "shipType": "steam_gunboat", "count": 4, "interval": 2.0, "pathIndex": 0 },
+        { "shipType": "heavy_ironclad", "count": 2, "interval": 3.2, "pathIndex": 0 },
+        { "shipType": "steam_gunboat", "count": 4, "interval": 2.0, "pathIndex": 1 },
+        { "shipType": "heavy_ironclad", "count": 2, "interval": 3.2, "pathIndex": 1 }
+      ]
+    }
+  ]
+}
